@@ -1,0 +1,63 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/include/opencv2/rapid.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_rapid",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/histogram.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_rapid",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/rapid.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_rapid",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/precomp.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_rapid",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/rapid/vs_version.rc"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/rapid/opencv_rapid_main.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Extra",
+			"opencv_rapid",
+			"Module"
+		],
+		"name" : "opencv_rapid"
+	}
+}

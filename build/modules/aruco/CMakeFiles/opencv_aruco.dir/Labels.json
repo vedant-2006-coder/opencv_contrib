@@ -1,0 +1,90 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/include/opencv2/aruco.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/include/opencv2/aruco/aruco_calib.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/include/opencv2/aruco/charuco.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/src/aruco.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/src/aruco_calib.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/src/charuco.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/aruco/src/precomp.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_aruco",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/aruco/vs_version.rc"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/aruco/opencv_aruco_main.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Extra",
+			"opencv_aruco",
+			"Module"
+		],
+		"name" : "opencv_aruco"
+	}
+}

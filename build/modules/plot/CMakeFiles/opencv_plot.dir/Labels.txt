@@ -1,0 +1,21 @@
+# Target labels
+ Extra
+ opencv_plot
+ Module
+# Source files and their labels
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/plot/include/opencv2/plot.hpp
+ Extra
+ opencv_plot
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/plot/src/plot.cpp
+ Extra
+ opencv_plot
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/plot/src/precomp.hpp
+ Extra
+ opencv_plot
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/plot/vs_version.rc
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/plot/opencv_plot_main.cpp

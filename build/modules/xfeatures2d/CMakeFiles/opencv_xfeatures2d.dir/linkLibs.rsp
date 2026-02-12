@@ -1,0 +1,1 @@
+ ../../lib/libopencv_ml4140.dll.a ../../lib/libopencv_shape4140.dll.a -lpthread ../../lib/libopencv_calib3d4140.dll.a ../../lib/libopencv_features2d4140.dll.a ../../lib/libopencv_flann4140.dll.a ../../lib/libopencv_imgproc4140.dll.a ../../lib/libopencv_core4140.dll.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

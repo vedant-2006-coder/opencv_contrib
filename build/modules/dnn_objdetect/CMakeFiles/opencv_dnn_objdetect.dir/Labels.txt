@@ -1,0 +1,21 @@
+# Target labels
+ Extra
+ opencv_dnn_objdetect
+ Module
+# Source files and their labels
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/dnn_objdetect/include/opencv2/core_detect.hpp
+ Extra
+ opencv_dnn_objdetect
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/dnn_objdetect/src/core_detect.cpp
+ Extra
+ opencv_dnn_objdetect
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/dnn_objdetect/src/precomp.hpp
+ Extra
+ opencv_dnn_objdetect
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/dnn_objdetect/vs_version.rc
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/dnn_objdetect/opencv_dnn_objdetect_main.cpp

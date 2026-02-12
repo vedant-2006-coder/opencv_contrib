@@ -1,0 +1,25 @@
+# Target labels
+ Extra
+ opencv_intensity_transform
+ Module
+# Source files and their labels
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/include/opencv2/intensity_transform.hpp
+ Extra
+ opencv_intensity_transform
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/bimef.cpp
+ Extra
+ opencv_intensity_transform
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/intensity_transform.cpp
+ Extra
+ opencv_intensity_transform
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/precomp.hpp
+ Extra
+ opencv_intensity_transform
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/intensity_transform/vs_version.rc
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/intensity_transform/opencv_intensity_transform_main.cpp

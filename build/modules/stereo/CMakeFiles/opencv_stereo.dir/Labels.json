@@ -1,0 +1,126 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/include/opencv2/stereo.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/include/opencv2/stereo/descriptor.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/include/opencv2/stereo/quasi_dense_stereo.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/include/opencv2/stereo/stereo.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/descriptor.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/quasi_dense_stereo.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/stereo_binary_bm.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/stereo_binary_sgbm.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/descriptor.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/matching.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/stereo/src/precomp.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_stereo",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/stereo/vs_version.rc"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/stereo/opencv_stereo_main.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Extra",
+			"opencv_stereo",
+			"Module"
+		],
+		"name" : "opencv_stereo"
+	}
+}

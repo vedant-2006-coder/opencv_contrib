@@ -1,0 +1,25 @@
+# Target labels
+ Extra
+ opencv_signal
+ Module
+# Source files and their labels
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/signal/include/opencv2/signal.hpp
+ Extra
+ opencv_signal
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/signal/include/opencv2/signal/signal_resample.hpp
+ Extra
+ opencv_signal
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/signal/src/signal_resample.cpp
+ Extra
+ opencv_signal
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/signal/src/precomp.hpp
+ Extra
+ opencv_signal
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/signal/vs_version.rc
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/signal/opencv_signal_main.cpp

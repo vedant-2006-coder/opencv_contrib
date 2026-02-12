@@ -1,0 +1,808 @@
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command line option '-Wnon-virtual-dtor' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type  -Wnon-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_6952e/fast
+mingw32-make  -f CMakeFiles/cmTC_6952e.dir/build.make CMakeFiles/cmTC_6952e.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_6952e.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type  -Wnon-virtual-dtor -o CMakeFiles/cmTC_6952e.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+cc1.exe: warning: command line option '-Wnon-virtual-dtor' is valid for C++/ObjC++ but not for C
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_6952e.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_6952e.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_6952e.dir/objects.a @CMakeFiles/cmTC_6952e.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_6952e.dir/objects.a -Wl,--no-whole-archive -o cmTC_6952e.exe -Wl,--out-implib,libcmTC_6952e.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_6952e.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wmissing-prototypes'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_6779d/fast
+mingw32-make  -f CMakeFiles/cmTC_6779d.dir/build.make CMakeFiles/cmTC_6779d.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_6779d.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wmissing-prototypes -o CMakeFiles/cmTC_6779d.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus.exe: warning: command line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking CXX executable cmTC_6779d.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_6779d.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_6779d.dir/objects.a @CMakeFiles/cmTC_6779d.dir/objects1.rsp
+C:/MinGW/bin/g++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_6779d.dir/objects.a -Wl,--no-whole-archive -o cmTC_6779d.exe -Wl,--out-implib,libcmTC_6779d.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_6779d.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wstrict-prototypes'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_586ed/fast
+mingw32-make  -f CMakeFiles/cmTC_586ed.dir/build.make CMakeFiles/cmTC_586ed.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_586ed.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wstrict-prototypes -o CMakeFiles/cmTC_586ed.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus.exe: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking CXX executable cmTC_586ed.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_586ed.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_586ed.dir/objects.a @CMakeFiles/cmTC_586ed.dir/objects1.rsp
+C:/MinGW/bin/g++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_586ed.dir/objects.a -Wl,--no-whole-archive -o cmTC_586ed.exe -Wl,--out-implib,libcmTC_586ed.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_586ed.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command line option '-Wsign-promo' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow  -Wsign-promo'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_9af05/fast
+mingw32-make  -f CMakeFiles/cmTC_9af05.dir/build.make CMakeFiles/cmTC_9af05.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9af05.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow  -Wsign-promo -o CMakeFiles/cmTC_9af05.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+cc1.exe: warning: command line option '-Wsign-promo' is valid for C++/ObjC++ but not for C
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_9af05.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_9af05.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_9af05.dir/objects.a @CMakeFiles/cmTC_9af05.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_9af05.dir/objects.a -Wl,--no-whole-archive -o cmTC_9af05.exe -Wl,--out-implib,libcmTC_9af05.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_9af05.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wsuggest-override'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_ed5d3/fast
+mingw32-make  -f CMakeFiles/cmTC_ed5d3.dir/build.make CMakeFiles/cmTC_ed5d3.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_ed5d3.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wsuggest-override -o CMakeFiles/cmTC_ed5d3.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+cc1.exe: warning: command line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_ed5d3.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_ed5d3.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_ed5d3.dir/objects.a @CMakeFiles/cmTC_ed5d3.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_ed5d3.dir/objects.a -Wl,--no-whole-archive -o cmTC_ed5d3.exe -Wl,--out-implib,libcmTC_ed5d3.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_ed5d3.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wno-delete-non-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_9d57b/fast
+mingw32-make  -f CMakeFiles/cmTC_9d57b.dir/build.make CMakeFiles/cmTC_9d57b.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9d57b.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wno-delete-non-virtual-dtor -o CMakeFiles/cmTC_9d57b.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+cc1.exe: warning: command line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_9d57b.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_9d57b.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_9d57b.dir/objects.a @CMakeFiles/cmTC_9d57b.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_9d57b.dir/objects.a -Wl,--no-whole-archive -o cmTC_9d57b.exe -Wl,--out-implib,libcmTC_9d57b.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_9d57b.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-unnamed-type-template-args''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_052d3/fast
+mingw32-make  -f CMakeFiles/cmTC_052d3.dir/build.make CMakeFiles/cmTC_052d3.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_052d3.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -O3 -DNDEBUG -std=c++11    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor  -Wno-unnamed-type-template-args -o CMakeFiles/cmTC_052d3.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-unnamed-type-template-args'
+Linking CXX executable cmTC_052d3.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_052d3.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_052d3.dir/objects.a @CMakeFiles/cmTC_052d3.dir/objects1.rsp
+C:/MinGW/bin/g++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_052d3.dir/objects.a -Wl,--no-whole-archive -o cmTC_052d3.exe -Wl,--out-implib,libcmTC_052d3.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_052d3.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-unnamed-type-template-args''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_a403b/fast
+mingw32-make  -f CMakeFiles/cmTC_a403b.dir/build.make CMakeFiles/cmTC_a403b.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a403b.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi  -Wno-unnamed-type-template-args -o CMakeFiles/cmTC_a403b.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-unnamed-type-template-args'
+Linking C executable cmTC_a403b.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_a403b.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_a403b.dir/objects.a @CMakeFiles/cmTC_a403b.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_a403b.dir/objects.a -Wl,--no-whole-archive -o cmTC_a403b.exe -Wl,--out-implib,libcmTC_a403b.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_a403b.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp'
+    check option: ''
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_e9296/fast
+mingw32-make  -f CMakeFiles/cmTC_e9296.dir/build.make CMakeFiles/cmTC_e9296.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_e9296.dir/cpu_sse2.cpp.obj
+C:/MinGW/bin/g++.exe   -O3 -DNDEBUG -std=c++11 -o CMakeFiles/cmTC_e9296.dir/cpu_sse2.cpp.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp: In function '__m128i _v128_comgt_epu32(const __m128i&, const __m128i&)':
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:3:68: warning: SSE vector return without SSE enabled changes the ABI [-Wpsabi]
+ inline __m128i _v128_comgt_epu32(const __m128i& a, const __m128i& b)
+                                                                    ^
+In file included from C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:1:0:
+c:\mingw\lib\gcc\mingw32\6.3.0\include\emmintrin.h:1340:1: error: inlining failed in call to always_inline '__m128i _mm_cmpgt_epi32(__m128i, __m128i)': target specific option mismatch
+ _mm_cmpgt_epi32 (__m128i __A, __m128i __B)
+ ^~~~~~~~~~~~~~~
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:6:27: note: called from here
+     return _mm_cmpgt_epi32(_mm_xor_si128(a, delta), _mm_xor_si128(b, delta));
+            ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:1:0:
+c:\mingw\lib\gcc\mingw32\6.3.0\include\emmintrin.h:1286:1: error: inlining failed in call to always_inline '__m128i _mm_xor_si128(__m128i, __m128i)': target specific option mismatch
+ _mm_xor_si128 (__m128i __A, __m128i __B)
+ ^~~~~~~~~~~~~
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:6:27: note: called from here
+     return _mm_cmpgt_epi32(_mm_xor_si128(a, delta), _mm_xor_si128(b, delta));
+            ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:1:0:
+c:\mingw\lib\gcc\mingw32\6.3.0\include\emmintrin.h:1286:1: error: inlining failed in call to always_inline '__m128i _mm_xor_si128(__m128i, __m128i)': target specific option mismatch
+ _mm_xor_si128 (__m128i __A, __m128i __B)
+ ^~~~~~~~~~~~~
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:6:27: note: called from here
+     return _mm_cmpgt_epi32(_mm_xor_si128(a, delta), _mm_xor_si128(b, delta));
+            ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:1:0:
+c:\mingw\lib\gcc\mingw32\6.3.0\include\emmintrin.h:637:1: error: inlining failed in call to always_inline '__m128i _mm_set1_epi32(int)': target specific option mismatch
+ _mm_set1_epi32 (int __A)
+ ^~~~~~~~~~~~~~
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/cmake/checks/cpu_sse2.cpp:5:57: note: called from here
+     const __m128i delta = _mm_set1_epi32((int)0x80000000);
+                                                         ^
+CMakeFiles/cmTC_e9296.dir/build.make:80: recipe for target 'CMakeFiles/cmTC_e9296.dir/cpu_sse2.cpp.obj' failed
+mingw32-make[1]: *** [CMakeFiles/cmTC_e9296.dir/cpu_sse2.cpp.obj] Error 1
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Makefile:134: recipe for target 'cmTC_e9296/fast' failed
+mingw32-make: *** [cmTC_e9296/fast] Error 2
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1.exe: warning: command line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -fvisibility-inlines-hidden'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_fc894/fast
+mingw32-make  -f CMakeFiles/cmTC_fc894.dir/build.make CMakeFiles/cmTC_fc894.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_fc894.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -O3 -DNDEBUG    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -fvisibility-inlines-hidden -o CMakeFiles/cmTC_fc894.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+cc1.exe: warning: command line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_fc894.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_fc894.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_fc894.dir/objects.a @CMakeFiles/cmTC_fc894.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/cmTC_fc894.dir/objects.a -Wl,--no-whole-archive -o cmTC_fc894.exe -Wl,--out-implib,libcmTC_fc894.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_fc894.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-shorten-64-to-32''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-shorten-64-to-32'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_79629/fast
+mingw32-make  -f CMakeFiles/cmTC_79629.dir/build.make CMakeFiles/cmTC_79629.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_79629.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG    -Wno-shorten-64-to-32 -o CMakeFiles/cmTC_79629.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-shorten-64-to-32'
+Linking C executable cmTC_79629.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_79629.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_79629.dir/objects.a @CMakeFiles/cmTC_79629.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_79629.dir/objects.a -Wl,--no-whole-archive -o cmTC_79629.exe -Wl,--out-implib,libcmTC_79629.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_79629.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-implicit-fallthrough''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-implicit-fallthrough'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_5fffa/fast
+mingw32-make  -f CMakeFiles/cmTC_5fffa.dir/build.make CMakeFiles/cmTC_5fffa.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5fffa.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-attributes -Wno-strict-prototypes -Wno-missing-prototypes -Wno-missing-declarations -Wno-shift-negative-value -Wno-undef  -O3 -DNDEBUG  -DNDEBUG    -Wno-implicit-fallthrough -o CMakeFiles/cmTC_5fffa.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-implicit-fallthrough'
+Linking C executable cmTC_5fffa.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_5fffa.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_5fffa.dir/objects.a @CMakeFiles/cmTC_5fffa.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-attributes -Wno-strict-prototypes -Wno-missing-prototypes -Wno-missing-declarations -Wno-shift-negative-value -Wno-undef  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_5fffa.dir/objects.a -Wl,--no-whole-archive -o cmTC_5fffa.exe -Wl,--out-implib,libcmTC_5fffa.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_5fffa.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-array-parameter''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-array-parameter'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_8fec4/fast
+mingw32-make  -f CMakeFiles/cmTC_8fec4.dir/build.make CMakeFiles/cmTC_8fec4.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_8fec4.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wstrict-prototypes -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations -Wno-undef -Wno-unused -Wno-sign-compare -Wno-cast-align -Wno-shadow -Wno-maybe-uninitialized -Wno-pointer-to-int-cast -Wno-int-to-pointer-cast -Wno-misleading-indentation -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG    -Wno-array-parameter -o CMakeFiles/cmTC_8fec4.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-array-parameter'
+Linking C executable cmTC_8fec4.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_8fec4.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_8fec4.dir/objects.a @CMakeFiles/cmTC_8fec4.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wstrict-prototypes -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations -Wno-undef -Wno-unused -Wno-sign-compare -Wno-cast-align -Wno-shadow -Wno-maybe-uninitialized -Wno-pointer-to-int-cast -Wno-int-to-pointer-cast -Wno-misleading-indentation -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_8fec4.dir/objects.a -Wl,--no-whole-archive -o cmTC_8fec4.exe -Wl,--out-implib,libcmTC_8fec4.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_8fec4.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus.exe: warning: command line option '-Wno-missing-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-missing-prototypes'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_ae896/fast
+mingw32-make  -f CMakeFiles/cmTC_ae896.dir/build.make CMakeFiles/cmTC_ae896.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_ae896.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-missing-declarations -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-missing-prototypes -o CMakeFiles/cmTC_ae896.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus.exe: warning: command line option '-Wno-missing-prototypes' is valid for C/ObjC but not for C++
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking CXX executable cmTC_ae896.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_ae896.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_ae896.dir/objects.a @CMakeFiles/cmTC_ae896.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-missing-declarations -Wno-unused-parameter  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_ae896.dir/objects.a -Wl,--no-whole-archive -o cmTC_ae896.exe -Wl,--out-implib,libcmTC_ae896.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_ae896.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-implicit-const-int-float-conversion''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-implicit-const-int-float-conversion'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_448fb/fast
+mingw32-make  -f CMakeFiles/cmTC_448fb.dir/build.make CMakeFiles/cmTC_448fb.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_448fb.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG    -Wno-implicit-const-int-float-conversion -o CMakeFiles/cmTC_448fb.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-implicit-const-int-float-conversion'
+Linking C executable cmTC_448fb.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_448fb.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_448fb.dir/objects.a @CMakeFiles/cmTC_448fb.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_448fb.dir/objects.a -Wl,--no-whole-archive -o cmTC_448fb.exe -Wl,--out-implib,libcmTC_448fb.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_448fb.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-documentation''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-documentation'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_01439/fast
+mingw32-make  -f CMakeFiles/cmTC_01439.dir/build.make CMakeFiles/cmTC_01439.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_01439.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations  -O3 -DNDEBUG  -DNDEBUG    -Wno-documentation -o CMakeFiles/cmTC_01439.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-documentation'
+Linking C executable cmTC_01439.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_01439.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_01439.dir/objects.a @CMakeFiles/cmTC_01439.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_01439.dir/objects.a -Wl,--no-whole-archive -o cmTC_01439.exe -Wl,--out-implib,libcmTC_01439.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_01439.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-cast-function-type''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-cast-function-type'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_0c7c4/fast
+mingw32-make  -f CMakeFiles/cmTC_0c7c4.dir/build.make CMakeFiles/cmTC_0c7c4.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0c7c4.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations -Wno-undef -Wno-strict-prototypes  -O3 -DNDEBUG  -DNDEBUG    -Wno-cast-function-type -o CMakeFiles/cmTC_0c7c4.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-cast-function-type'
+Linking C executable cmTC_0c7c4.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_0c7c4.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_0c7c4.dir/objects.a @CMakeFiles/cmTC_0c7c4.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-unused-but-set-variable -Wno-missing-prototypes -Wno-missing-declarations -Wno-undef -Wno-strict-prototypes  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_0c7c4.dir/objects.a -Wl,--no-whole-archive -o cmTC_0c7c4.exe -Wl,--out-implib,libcmTC_0c7c4.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_0c7c4.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1.exe: warning: unrecognized command line option '-Wno-null-pointer-subtraction''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -Wno-null-pointer-subtraction'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_727af/fast
+mingw32-make  -f CMakeFiles/cmTC_727af.dir/build.make CMakeFiles/cmTC_727af.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_727af.dir/src.c.obj
+C:/MinGW/bin/gcc.exe   -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-undef -Wno-cast-align -Wno-unused-parameter -Wno-sign-compare -Wno-maybe-uninitialized  -O3 -DNDEBUG  -DNDEBUG    -Wno-null-pointer-subtraction -o CMakeFiles/cmTC_727af.dir/src.c.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1.exe: warning: unrecognized command line option '-Wno-null-pointer-subtraction'
+Linking C executable cmTC_727af.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_727af.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_727af.dir/objects.a @CMakeFiles/cmTC_727af.dir/objects1.rsp
+C:/MinGW/bin/gcc.exe    -fsigned-char -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-psabi -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -Wno-undef -Wno-cast-align -Wno-unused-parameter -Wno-sign-compare -Wno-maybe-uninitialized  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_727af.dir/objects.a -Wl,--no-whole-archive -o cmTC_727af.exe -Wl,--out-implib,libcmTC_727af.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_727af.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-inconsistent-missing-override''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-inconsistent-missing-override'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_3c982/fast
+mingw32-make  -f CMakeFiles/cmTC_3c982.dir/build.make CMakeFiles/cmTC_3c982.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_3c982.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-inconsistent-missing-override -o CMakeFiles/cmTC_3c982.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-inconsistent-missing-override'
+Linking CXX executable cmTC_3c982.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_3c982.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_3c982.dir/objects.a @CMakeFiles/cmTC_3c982.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_3c982.dir/objects.a -Wl,--no-whole-archive -o cmTC_3c982.exe -Wl,--out-implib,libcmTC_3c982.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_3c982.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-implicit-fallthrough''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-implicit-fallthrough'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_4b6eb/fast
+mingw32-make  -f CMakeFiles/cmTC_4b6eb.dir/build.make CMakeFiles/cmTC_4b6eb.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_4b6eb.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-implicit-fallthrough -o CMakeFiles/cmTC_4b6eb.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-implicit-fallthrough'
+Linking CXX executable cmTC_4b6eb.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_4b6eb.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_4b6eb.dir/objects.a @CMakeFiles/cmTC_4b6eb.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_4b6eb.dir/objects.a -Wl,--no-whole-archive -o cmTC_4b6eb.exe -Wl,--out-implib,libcmTC_4b6eb.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_4b6eb.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-implicit-const-int-float-conversion''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-implicit-const-int-float-conversion'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_e04ee/fast
+mingw32-make  -f CMakeFiles/cmTC_e04ee.dir/build.make CMakeFiles/cmTC_e04ee.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_e04ee.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-implicit-const-int-float-conversion -o CMakeFiles/cmTC_e04ee.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-implicit-const-int-float-conversion'
+Linking CXX executable cmTC_e04ee.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_e04ee.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_e04ee.dir/objects.a @CMakeFiles/cmTC_e04ee.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_e04ee.dir/objects.a -Wl,--no-whole-archive -o cmTC_e04ee.exe -Wl,--out-implib,libcmTC_e04ee.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_e04ee.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-nontrivial-memcall''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-nontrivial-memcall'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_3322a/fast
+mingw32-make  -f CMakeFiles/cmTC_3322a.dir/build.make CMakeFiles/cmTC_3322a.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_3322a.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-nontrivial-memcall -o CMakeFiles/cmTC_3322a.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-nontrivial-memcall'
+Linking CXX executable cmTC_3322a.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_3322a.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_3322a.dir/objects.a @CMakeFiles/cmTC_3322a.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wsign-promo -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-shadow -Wno-unused -Wno-sign-compare -Wno-undef -Wno-missing-declarations -Wno-uninitialized -Wno-switch -Wno-parentheses -Wno-array-bounds -Wno-extra -Wno-deprecated-declarations -Wno-misleading-indentation -Wno-deprecated -Wno-suggest-override -Wno-tautological-compare -Wno-reorder -Wno-unused-result  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_3322a.dir/objects.a -Wl,--no-whole-archive -o cmTC_3322a.exe -Wl,--out-implib,libcmTC_3322a.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_3322a.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-tautological-undefined-compare''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-tautological-undefined-compare'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_4d921/fast
+mingw32-make  -f CMakeFiles/cmTC_4d921.dir/build.make CMakeFiles/cmTC_4d921.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_4d921.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-tautological-undefined-compare -o CMakeFiles/cmTC_4d921.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-tautological-undefined-compare'
+Linking CXX executable cmTC_4d921.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_4d921.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_4d921.dir/objects.a @CMakeFiles/cmTC_4d921.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_4d921.dir/objects.a -Wl,--no-whole-archive -o cmTC_4d921.exe -Wl,--out-implib,libcmTC_4d921.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_4d921.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-shorten-64-to-32''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-shorten-64-to-32'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_af92c/fast
+mingw32-make  -f CMakeFiles/cmTC_af92c.dir/build.make CMakeFiles/cmTC_af92c.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_af92c.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-shorten-64-to-32 -o CMakeFiles/cmTC_af92c.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-shorten-64-to-32'
+Linking CXX executable cmTC_af92c.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_af92c.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_af92c.dir/objects.a @CMakeFiles/cmTC_af92c.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_af92c.dir/objects.a -Wl,--no-whole-archive -o cmTC_af92c.exe -Wl,--out-implib,libcmTC_af92c.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_af92c.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-enum-compare-switch''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-enum-compare-switch'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_40f80/fast
+mingw32-make  -f CMakeFiles/cmTC_40f80.dir/build.make CMakeFiles/cmTC_40f80.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_40f80.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-enum-compare-switch -o CMakeFiles/cmTC_40f80.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-enum-compare-switch'
+Linking CXX executable cmTC_40f80.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_40f80.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_40f80.dir/objects.a @CMakeFiles/cmTC_40f80.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_40f80.dir/objects.a -Wl,--no-whole-archive -o cmTC_40f80.exe -Wl,--out-implib,libcmTC_40f80.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_40f80.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-stringop-overflow''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-stringop-overflow'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_fa04e/fast
+mingw32-make  -f CMakeFiles/cmTC_fa04e.dir/build.make CMakeFiles/cmTC_fa04e.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_fa04e.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-stringop-overflow -o CMakeFiles/cmTC_fa04e.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-stringop-overflow'
+Linking CXX executable cmTC_fa04e.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_fa04e.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_fa04e.dir/objects.a @CMakeFiles/cmTC_fa04e.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_fa04e.dir/objects.a -Wl,--no-whole-archive -o cmTC_fa04e.exe -Wl,--out-implib,libcmTC_fa04e.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_fa04e.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-stringop-overread''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-stringop-overread'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_b8d9d/fast
+mingw32-make  -f CMakeFiles/cmTC_b8d9d.dir/build.make CMakeFiles/cmTC_b8d9d.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_b8d9d.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-stringop-overread -o CMakeFiles/cmTC_b8d9d.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-stringop-overread'
+Linking CXX executable cmTC_b8d9d.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_b8d9d.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_b8d9d.dir/objects.a @CMakeFiles/cmTC_b8d9d.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_b8d9d.dir/objects.a -Wl,--no-whole-archive -o cmTC_b8d9d.exe -Wl,--out-implib,libcmTC_b8d9d.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_b8d9d.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-extra-semi''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-extra-semi'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_a1c4f/fast
+mingw32-make  -f CMakeFiles/cmTC_a1c4f.dir/build.make CMakeFiles/cmTC_a1c4f.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_a1c4f.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-extra-semi -o CMakeFiles/cmTC_a1c4f.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-extra-semi'
+Linking CXX executable cmTC_a1c4f.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_a1c4f.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_a1c4f.dir/objects.a @CMakeFiles/cmTC_a1c4f.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_a1c4f.dir/objects.a -Wl,--no-whole-archive -o cmTC_a1c4f.exe -Wl,--out-implib,libcmTC_a1c4f.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_a1c4f.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus.exe: warning: unrecognized command line option '-Wno-comma''
+Compilation failed:
+    source file: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -Wno-comma'
+===== BUILD LOG =====
+Change Dir: 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 mingw32-make -f Makefile cmTC_62cf8/fast
+mingw32-make  -f CMakeFiles/cmTC_62cf8.dir/build.make CMakeFiles/cmTC_62cf8.dir/build
+mingw32-make[1]: Entering directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_62cf8.dir/src.cxx.obj
+C:/MinGW/bin/g++.exe   -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG -std=c++11    -Wno-comma -o CMakeFiles/cmTC_62cf8.dir/src.cxx.obj -c C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus.exe: warning: unrecognized command line option '-Wno-comma'
+Linking CXX executable cmTC_62cf8.exe
+"C:/Program Files/CMake/bin/cmake.exe" -E rm -f CMakeFiles/cmTC_62cf8.dir/objects.a
+C:/MinGW/bin/ar.exe qc CMakeFiles/cmTC_62cf8.dir/objects.a @CMakeFiles/cmTC_62cf8.dir/objects1.rsp
+C:/MinGW/bin/g++.exe    -fsigned-char -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Winit-self -Wpointer-arith -Wuninitialized -Wno-psabi -Wno-delete-non-virtual-dtor -Wno-comment -fdiagnostics-show-option -fomit-frame-pointer -ffunction-sections -fdata-sections  -msse2 -mfpmath=sse -fvisibility=hidden -fvisibility-inlines-hidden -Wno-deprecated -Wno-missing-declarations -Wno-shadow -Wno-unused-parameter -Wno-unused-local-typedefs -Wno-sign-compare -Wno-sign-promo -Wno-undef -Wno-ignored-qualifiers -Wno-extra -Wno-unused-function -Wno-unused-const-variable -Wno-invalid-offsetof -Wno-suggest-override -Wno-array-bounds  -O3 -DNDEBUG  -DNDEBUG   -Wl,--gc-sections  -Wl,--whole-archive CMakeFiles/cmTC_62cf8.dir/objects.a -Wl,--no-whole-archive -o cmTC_62cf8.exe -Wl,--out-implib,libcmTC_62cf8.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_62cf8.dir/linkLibs.rsp
+mingw32-make[1]: Leaving directory 'C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/CMakeTmp'
+
+
+===== END =====
+

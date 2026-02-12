@@ -1,0 +1,711 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install",
+			"ocv_install_3rdparty_licenses",
+			"include",
+			"ippiw_done",
+			"ippiw_setup",
+			"_add_modules_1",
+			"ocv_glob_modules",
+			"ocv_register_modules",
+			"add_backend",
+			"ocv_gen_config"
+		],
+		"files" : 
+		[
+			"cmake/OpenCVUtils.cmake",
+			"cmake/OpenCVDetectDLPack.cmake",
+			"CMakeLists.txt",
+			"cmake/OpenCVFindIPP.cmake",
+			"cmake/OpenCVFindLibsPerf.cmake",
+			"cmake/OpenCVFindIPPIW.cmake",
+			"cmake/OpenCVDetectFlatbuffers.cmake",
+			"cmake/OpenCVDetectOpenCL.cmake",
+			"modules/gapi/cmake/DownloadADE.cmake",
+			"modules/gapi/cmake/init.cmake",
+			"cmake/OpenCVModule.cmake",
+			"3rdparty/ffmpeg/ffmpeg.cmake",
+			"modules/videoio/cmake/detect_ffmpeg.cmake",
+			"modules/videoio/cmake/init.cmake",
+			"cmake/OpenCVGenHeaders.cmake",
+			"cmake/OpenCVGenConfig.cmake",
+			"cmake/OpenCVGenSetupVars.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 643,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 4,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 817,
+				"parent" : 0
+			},
+			{
+				"file" : 4,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 12,
+				"parent" : 6
+			},
+			{
+				"file" : 3,
+				"parent" : 7
+			},
+			{
+				"command" : 1,
+				"file" : 3,
+				"line" : 277,
+				"parent" : 8
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 9
+			},
+			{
+				"command" : 1,
+				"file" : 3,
+				"line" : 279,
+				"parent" : 8
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 11
+			},
+			{
+				"command" : 1,
+				"file" : 3,
+				"line" : 283,
+				"parent" : 8
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 13
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 14,
+				"parent" : 6
+			},
+			{
+				"file" : 5,
+				"parent" : 15
+			},
+			{
+				"command" : 4,
+				"file" : 5,
+				"line" : 170,
+				"parent" : 16
+			},
+			{
+				"command" : 3,
+				"file" : 5,
+				"line" : 94,
+				"parent" : 17
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 36,
+				"parent" : 18
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 19
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 36,
+				"parent" : 18
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 21
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 36,
+				"parent" : 18
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 23
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 820,
+				"parent" : 0
+			},
+			{
+				"file" : 6,
+				"parent" : 25
+			},
+			{
+				"command" : 1,
+				"file" : 6,
+				"line" : 4,
+				"parent" : 26
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 27
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 884,
+				"parent" : 0
+			},
+			{
+				"file" : 7,
+				"parent" : 29
+			},
+			{
+				"command" : 1,
+				"file" : 7,
+				"line" : 8,
+				"parent" : 30
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 31
+			},
+			{
+				"command" : 7,
+				"file" : 2,
+				"line" : 1097,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 10,
+				"line" : 408,
+				"parent" : 33
+			},
+			{
+				"command" : 5,
+				"file" : 10,
+				"line" : 361,
+				"parent" : 34
+			},
+			{
+				"command" : 2,
+				"file" : 10,
+				"line" : 298,
+				"parent" : 35
+			},
+			{
+				"file" : 9,
+				"parent" : 36
+			},
+			{
+				"command" : 2,
+				"file" : 9,
+				"line" : 20,
+				"parent" : 37
+			},
+			{
+				"file" : 8,
+				"parent" : 38
+			},
+			{
+				"command" : 1,
+				"file" : 8,
+				"line" : 51,
+				"parent" : 39
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 40
+			},
+			{
+				"command" : 2,
+				"file" : 10,
+				"line" : 298,
+				"parent" : 35
+			},
+			{
+				"file" : 13,
+				"parent" : 42
+			},
+			{
+				"command" : 8,
+				"file" : 13,
+				"line" : 11,
+				"parent" : 43
+			},
+			{
+				"command" : 2,
+				"file" : 13,
+				"line" : 7,
+				"parent" : 44
+			},
+			{
+				"file" : 12,
+				"parent" : 45
+			},
+			{
+				"command" : 2,
+				"file" : 12,
+				"line" : 16,
+				"parent" : 46
+			},
+			{
+				"file" : 11,
+				"parent" : 47
+			},
+			{
+				"command" : 1,
+				"file" : 11,
+				"line" : 44,
+				"parent" : 48
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 49
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1352,
+				"parent" : 49
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 1122,
+				"parent" : 0
+			},
+			{
+				"file" : 14,
+				"parent" : 52
+			},
+			{
+				"command" : 0,
+				"file" : 14,
+				"line" : 4,
+				"parent" : 53
+			},
+			{
+				"command" : 0,
+				"file" : 14,
+				"line" : 32,
+				"parent" : 53
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 1133,
+				"parent" : 0
+			},
+			{
+				"file" : 15,
+				"parent" : 56
+			},
+			{
+				"command" : 9,
+				"file" : 15,
+				"line" : 147,
+				"parent" : 57
+			},
+			{
+				"command" : 0,
+				"file" : 15,
+				"line" : 118,
+				"parent" : 58
+			},
+			{
+				"command" : 0,
+				"file" : 15,
+				"line" : 119,
+				"parent" : 58
+			},
+			{
+				"command" : 0,
+				"file" : 15,
+				"line" : 127,
+				"parent" : 58
+			},
+			{
+				"command" : 0,
+				"file" : 2,
+				"line" : 1176,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 1201,
+				"parent" : 0
+			},
+			{
+				"file" : 16,
+				"parent" : 63
+			},
+			{
+				"command" : 0,
+				"file" : 16,
+				"line" : 66,
+				"parent" : 64
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 4,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "3rdparty/dlpack/LICENSE",
+					"to" : "dlpack-LICENSE"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 10,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/icv/readme.htm",
+					"to" : "ippicv-readme.htm"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 12,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/EULA.rtf",
+					"to" : "ippicv-EULA.rtf"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 14,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/third-party-programs.txt",
+					"to" : "ippicv-third-party-programs.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 20,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/icv/../iw/../support.txt",
+					"to" : "ippiw-support.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 22,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/icv/../iw/../third-party-programs.txt",
+					"to" : "ippiw-third-party-programs.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 24,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/icv/../iw/../EULA.rtf",
+					"to" : "ippiw-EULA.rtf"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 28,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "3rdparty/flatbuffers/LICENSE.txt",
+					"to" : "flatbuffers-LICENSE.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 32,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "3rdparty/include/opencl/LICENSE.txt",
+					"to" : "opencl-headers-LICENSE.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 41,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ade/ade-0.1.2e/LICENSE",
+					"to" : "ade-LICENSE"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 50,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "3rdparty/ffmpeg/license.txt",
+					"to" : "ffmpeg-license.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 51,
+			"component" : "licenses",
+			"destination" : "etc/licenses",
+			"paths" : 
+			[
+				{
+					"from" : "3rdparty/ffmpeg/readme.txt",
+					"to" : "ffmpeg-readme.txt"
+				}
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 54,
+			"component" : "dev",
+			"destination" : "include/opencv2",
+			"paths" : 
+			[
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 55,
+			"component" : "dev",
+			"destination" : "include/opencv2",
+			"paths" : 
+			[
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 59,
+			"component" : "dev",
+			"destination" : "x64/vc18/lib",
+			"exportName" : "OpenCVModules",
+			"exportTargets" : 
+			[
+				{
+					"id" : "opencv_core::@90e83aff1e86c0750a9d",
+					"index" : 22
+				},
+				{
+					"id" : "opencv_flann::@b7c07563ccf30005c216",
+					"index" : 26
+				},
+				{
+					"id" : "opencv_imgproc::@46089d46ac6964f10538",
+					"index" : 31
+				},
+				{
+					"id" : "opencv_ml::@b79385d0caec563eb03e",
+					"index" : 33
+				},
+				{
+					"id" : "opencv_photo::@7fc8438b288b9566f339",
+					"index" : 50
+				},
+				{
+					"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462",
+					"index" : 23
+				},
+				{
+					"id" : "opencv_features2d::@4f2b1ecb2cf869bde395",
+					"index" : 25
+				},
+				{
+					"id" : "opencv_imgcodecs::@e5f64ca75d8a3efadfa0",
+					"index" : 30
+				},
+				{
+					"id" : "opencv_videoio::@368e281a2b3422cd0411",
+					"index" : 72
+				},
+				{
+					"id" : "opencv_calib3d::@e8558e004ddb3d41eff9",
+					"index" : 21
+				},
+				{
+					"id" : "opencv_highgui::@eec24f45586c5b1a2074",
+					"index" : 28
+				},
+				{
+					"id" : "opencv_objdetect::@7f5df5b9e7e68549eda2",
+					"index" : 36
+				},
+				{
+					"id" : "opencv_stitching::@c90dc6396798f553fb2f",
+					"index" : 51
+				},
+				{
+					"id" : "opencv_video::@08df6c0062966df3c8f9",
+					"index" : 71
+				},
+				{
+					"id" : "opencv_gapi::@77f52973fba75ea81765",
+					"index" : 27
+				}
+			],
+			"paths" : 
+			[
+				"CMakeFiles/Export/197890ab5a3486d4c5b4f56b0f1f85f7/OpenCVModules.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 60,
+			"component" : "dev",
+			"destination" : "x64/vc18/lib",
+			"paths" : 
+			[
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/win-install/OpenCVConfig-version.cmake",
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/win-install/x64/vc18/lib/OpenCVConfig.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 61,
+			"component" : "dev",
+			"destination" : ".",
+			"paths" : 
+			[
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/win-install/OpenCVConfig-version.cmake",
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/win-install/OpenCVConfig.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 62,
+			"component" : "libs",
+			"destination" : ".",
+			"paths" : 
+			[
+				"LICENSE"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 65,
+			"component" : "scripts",
+			"destination" : ".",
+			"paths" : 
+			[
+				"C:/Users/vedshiva/OneDrive/Documents/gsoc/build/CMakeFiles/install/setup_vars_opencv4.cmd"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	}
+}

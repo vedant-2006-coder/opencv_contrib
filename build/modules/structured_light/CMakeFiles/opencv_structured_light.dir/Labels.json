@@ -1,0 +1,90 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/include/opencv2/structured_light.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/include/opencv2/structured_light/graycodepattern.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/include/opencv2/structured_light/sinusoidalpattern.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/include/opencv2/structured_light/structured_light.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/src/graycodepattern.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/src/sinusoidalpattern.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/structured_light/src/precomp.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_structured_light",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/structured_light/vs_version.rc"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/structured_light/opencv_structured_light_main.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Extra",
+			"opencv_structured_light",
+			"Module"
+		],
+		"name" : "opencv_structured_light"
+	}
+}

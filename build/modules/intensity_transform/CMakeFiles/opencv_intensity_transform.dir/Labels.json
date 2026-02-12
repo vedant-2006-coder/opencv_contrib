@@ -1,0 +1,63 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/include/opencv2/intensity_transform.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_intensity_transform",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/bimef.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_intensity_transform",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/intensity_transform.cpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_intensity_transform",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/intensity_transform/src/precomp.hpp",
+			"labels" : 
+			[
+				"Extra",
+				"opencv_intensity_transform",
+				"Module"
+			]
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/intensity_transform/vs_version.rc"
+		},
+		{
+			"file" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/intensity_transform/opencv_intensity_transform_main.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Extra",
+			"opencv_intensity_transform",
+			"Module"
+		],
+		"name" : "opencv_intensity_transform"
+	}
+}

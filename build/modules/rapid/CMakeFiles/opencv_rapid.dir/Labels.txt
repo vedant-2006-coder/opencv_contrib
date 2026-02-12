@@ -1,0 +1,25 @@
+# Target labels
+ Extra
+ opencv_rapid
+ Module
+# Source files and their labels
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/include/opencv2/rapid.hpp
+ Extra
+ opencv_rapid
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/histogram.cpp
+ Extra
+ opencv_rapid
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/rapid.cpp
+ Extra
+ opencv_rapid
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv_contrib/modules/rapid/src/precomp.hpp
+ Extra
+ opencv_rapid
+ Module
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/cvconfig.h
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/opencv2/opencv_modules.hpp
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/rapid/vs_version.rc
+C:/Users/vedshiva/OneDrive/Documents/gsoc/build/modules/rapid/opencv_rapid_main.cpp

@@ -1,0 +1,6 @@
+build_and_test.ps1
+build_opencv.bat
+build_tests.bat
+CMakeDownloadLog.txt
+QUICK_TEST_GUIDE.md
+RUN_TESTS.md

@@ -1,0 +1,1 @@
+ ../../lib/libopencv_highgui4140.dll.a -lpthread ../../lib/libopencv_videoio4140.dll.a ../../lib/libopencv_imgcodecs4140.dll.a ../../lib/libopencv_imgproc4140.dll.a ../../lib/libopencv_core4140.dll.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
