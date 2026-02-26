@@ -841,14 +841,6 @@
 	[
 		{
 			"backtrace" : 12,
-			"id" : "zlib::@a32f650fa87381c3cb1c"
-		},
-		{
-			"backtrace" : 12,
-			"id" : "libjpeg-turbo::@d8685a25aedd541ce14b"
-		},
-		{
-			"backtrace" : 12,
 			"id" : "libtiff::@dbbbcbff84dd6265118e"
 		},
 		{
@@ -874,6 +866,14 @@
 		{
 			"backtrace" : 12,
 			"id" : "ipphal::@d36572e8b45421c6792c"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "zlib::@a32f650fa87381c3cb1c"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "libjpeg-turbo::@d8685a25aedd541ce14b"
 		},
 		{
 			"backtrace" : 9,

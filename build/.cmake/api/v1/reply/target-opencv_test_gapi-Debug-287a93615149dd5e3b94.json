@@ -857,19 +857,15 @@
 		},
 		{
 			"backtrace" : 6,
-			"id" : "opencv_videoio::@368e281a2b3422cd0411"
-		},
-		{
-			"backtrace" : 6,
 			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
 		},
 		{
 			"backtrace" : 6,
-			"id" : "opencv_highgui::@eec24f45586c5b1a2074"
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 6,
-			"id" : "opencv_ts::@c974cb34bd96d8662201"
+			"id" : "opencv_highgui::@eec24f45586c5b1a2074"
 		},
 		{
 			"backtrace" : 6,
@@ -878,6 +874,10 @@
 		{
 			"backtrace" : 6,
 			"id" : "opencv_gapi::@77f52973fba75ea81765"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "opencv_ts::@c974cb34bd96d8662201"
 		}
 	],
 	"id" : "opencv_test_gapi::@77f52973fba75ea81765",

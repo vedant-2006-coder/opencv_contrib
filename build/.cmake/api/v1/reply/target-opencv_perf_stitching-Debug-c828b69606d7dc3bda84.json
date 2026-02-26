@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "bin/opencv_perf_videod.exe"
+			"path" : "bin/opencv_perf_stitchingd.exe"
 		},
 		{
-			"path" : "bin/opencv_perf_videod.pdb"
+			"path" : "bin/opencv_perf_stitchingd.pdb"
 		}
 	],
 	"backtrace" : 4,
@@ -37,7 +37,7 @@
 		[
 			"cmake/OpenCVUtils.cmake",
 			"cmake/OpenCVModule.cmake",
-			"modules/video/CMakeLists.txt",
+			"modules/stitching/CMakeLists.txt",
 			"modules/ts/CMakeLists.txt",
 			"cmake/OpenCVCompilerOptions.cmake",
 			"CMakeLists.txt",
@@ -52,7 +52,7 @@
 			{
 				"command" : 3,
 				"file" : 2,
-				"line" : 2,
+				"line" : 11,
 				"parent" : 0
 			},
 			{
@@ -392,18 +392,6 @@
 				"parent" : 58
 			},
 			{
-				"command" : 17,
-				"file" : 1,
-				"line" : 728,
-				"parent" : 39
-			},
-			{
-				"command" : 16,
-				"file" : 0,
-				"line" : 382,
-				"parent" : 60
-			},
-			{
 				"command" : 14,
 				"file" : 5,
 				"line" : 627,
@@ -413,7 +401,7 @@
 				"command" : 13,
 				"file" : 0,
 				"line" : 315,
-				"parent" : 62
+				"parent" : 60
 			}
 		]
 	},
@@ -430,7 +418,7 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_video::@08df6c0062966df3c8f9"
+			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
 		},
 		{
 			"backtrace" : 7,
@@ -447,10 +435,6 @@
 		{
 			"backtrace" : 7,
 			"id" : "opencv_imgproc::@46089d46ac6964f10538"
-		},
-		{
-			"backtrace" : 7,
-			"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462"
 		},
 		{
 			"backtrace" : 7,
@@ -491,10 +475,6 @@
 		{
 			"backtrace" : 7,
 			"id" : "opencv_imgproc::@46089d46ac6964f10538"
-		},
-		{
-			"backtrace" : 7,
-			"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462"
 		},
 		{
 			"backtrace" : 7,
@@ -577,7 +557,7 @@
 				},
 				{
 					"backtrace" : 43,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/video/include"
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/stitching/include"
 				},
 				{
 					"backtrace" : 45,
@@ -597,26 +577,22 @@
 				},
 				{
 					"backtrace" : 53,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/dnn/include"
-				},
-				{
-					"backtrace" : 55,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/features2d/include"
 				},
 				{
-					"backtrace" : 57,
+					"backtrace" : 55,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/calib3d/include"
 				},
 				{
-					"backtrace" : 59,
+					"backtrace" : 57,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/videoio/include"
 				},
 				{
-					"backtrace" : 61,
+					"backtrace" : 59,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/highgui/include"
 				},
 				{
-					"backtrace" : 63,
+					"backtrace" : 61,
 					"isSystem" : true,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build"
 				}
@@ -637,15 +613,7 @@
 				2,
 				3,
 				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13
+				5
 			]
 		}
 	],
@@ -681,10 +649,6 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462"
-		},
-		{
-			"backtrace" : 7,
 			"id" : "opencv_features2d::@4f2b1ecb2cf869bde395"
 		},
 		{
@@ -693,11 +657,11 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_videoio::@368e281a2b3422cd0411"
+			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 7,
@@ -705,14 +669,14 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_ts::@c974cb34bd96d8662201"
+			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_video::@08df6c0062966df3c8f9"
+			"id" : "opencv_ts::@c974cb34bd96d8662201"
 		}
 	],
-	"id" : "opencv_perf_video::@08df6c0062966df3c8f9",
+	"id" : "opencv_perf_stitching::@c90dc6396798f553fb2f",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -740,17 +704,12 @@
 			},
 			{
 				"backtrace" : 7,
-				"fragment" : "lib\\opencv_video4140d.lib",
+				"fragment" : "lib\\opencv_stitching4140d.lib",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 7,
 				"fragment" : "lib\\opencv_highgui4140d.lib",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 7,
-				"fragment" : "lib\\opencv_dnn4140d.lib",
 				"role" : "libraries"
 			},
 			{
@@ -828,7 +787,7 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_video::@08df6c0062966df3c8f9"
+			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
 		},
 		{
 			"backtrace" : 7,
@@ -845,10 +804,6 @@
 		{
 			"backtrace" : 7,
 			"id" : "opencv_imgproc::@46089d46ac6964f10538"
-		},
-		{
-			"backtrace" : 7,
-			"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462"
 		},
 		{
 			"backtrace" : 7,
@@ -892,10 +847,6 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_dnn::@9bfb28f21a1ab2b0c462"
-		},
-		{
-			"backtrace" : 7,
 			"id" : "opencv_features2d::@4f2b1ecb2cf869bde395"
 		},
 		{
@@ -911,8 +862,8 @@
 			"id" : "ippicv::@6890427a1f51a3e7e1df"
 		}
 	],
-	"name" : "opencv_perf_video",
-	"nameOnDisk" : "opencv_perf_videod.exe",
+	"name" : "opencv_perf_stitching",
+	"nameOnDisk" : "opencv_perf_stitchingd.exe",
 	"orderDependencies" : 
 	[
 		{
@@ -926,8 +877,8 @@
 	],
 	"paths" : 
 	{
-		"build" : "modules/video",
-		"source" : "modules/video"
+		"build" : "modules/stitching",
+		"source" : "modules/stitching"
 	},
 	"sourceGroups" : 
 	[
@@ -936,7 +887,13 @@
 			"sourceIndexes" : 
 			[
 				0,
-				1,
+				1
+			]
+		},
+		{
+			"name" : "Src",
+			"sourceIndexes" : 
+			[
 				2,
 				3,
 				4,
@@ -944,25 +901,10 @@
 			]
 		},
 		{
-			"name" : "Src",
-			"sourceIndexes" : 
-			[
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13
-			]
-		},
-		{
 			"name" : "Include",
 			"sourceIndexes" : 
 			[
-				14,
-				15
+				6
 			]
 		}
 	],
@@ -971,95 +913,42 @@
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_bgfg_knn.cpp",
+			"path" : "modules/stitching/perf/opencl/perf_stitch.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_bgfg_mog2.cpp",
+			"path" : "modules/stitching/perf/opencl/perf_warpers.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_dis_optflow.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_motempl.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_optflow_farneback.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/opencl/perf_optflow_pyrlk.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_bgfg_knn.cpp",
+			"path" : "modules/stitching/perf/perf_estimators.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_bgfg_mog2.cpp",
+			"path" : "modules/stitching/perf/perf_main.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_disflow.cpp",
+			"path" : "modules/stitching/perf/perf_matchers.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_ecc.cpp",
+			"path" : "modules/stitching/perf/perf_stich.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_main.cpp",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_optflowpyrlk.cpp",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_trackers.cpp",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/video/perf/perf_variational_refinement.cpp",
-			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 4,
-			"path" : "modules/video/perf/perf_bgfg_utils.hpp",
-			"sourceGroupIndex" : 2
-		},
-		{
-			"backtrace" : 4,
-			"path" : "modules/video/perf/perf_precomp.hpp",
+			"path" : "modules/stitching/perf/perf_precomp.hpp",
 			"sourceGroupIndex" : 2
 		}
 	],

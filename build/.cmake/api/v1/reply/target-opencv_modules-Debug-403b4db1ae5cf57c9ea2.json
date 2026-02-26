@@ -24,14 +24,14 @@
 			"modules/dnn/CMakeLists.txt",
 			"modules/features2d/CMakeLists.txt",
 			"modules/imgcodecs/CMakeLists.txt",
-			"modules/videoio/CMakeLists.txt",
 			"modules/calib3d/CMakeLists.txt",
+			"modules/videoio/CMakeLists.txt",
 			"modules/highgui/CMakeLists.txt",
 			"modules/objdetect/CMakeLists.txt",
-			"modules/stitching/CMakeLists.txt",
-			"modules/ts/CMakeLists.txt",
 			"modules/video/CMakeLists.txt",
-			"modules/gapi/CMakeLists.txt"
+			"modules/gapi/CMakeLists.txt",
+			"modules/stitching/CMakeLists.txt",
+			"modules/ts/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -256,36 +256,36 @@
 				"file" : 11
 			},
 			{
-				"command" : 4,
-				"file" : 11,
-				"line" : 280,
-				"parent" : 41
-			},
-			{
-				"command" : 3,
-				"file" : 2,
-				"line" : 905,
-				"parent" : 42
-			},
-			{
-				"command" : 2,
-				"file" : 2,
-				"line" : 1005,
-				"parent" : 43
-			},
-			{
-				"file" : 12
-			},
-			{
 				"command" : 5,
-				"file" : 12,
+				"file" : 11,
 				"line" : 9,
-				"parent" : 45
+				"parent" : 41
 			},
 			{
 				"command" : 4,
 				"file" : 2,
 				"line" : 1121,
+				"parent" : 42
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 905,
+				"parent" : 43
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 1005,
+				"parent" : 44
+			},
+			{
+				"file" : 12
+			},
+			{
+				"command" : 4,
+				"file" : 12,
+				"line" : 280,
 				"parent" : 46
 			},
 			{
@@ -354,7 +354,7 @@
 			{
 				"command" : 5,
 				"file" : 15,
-				"line" : 11,
+				"line" : 2,
 				"parent" : 59
 			},
 			{
@@ -381,7 +381,7 @@
 			{
 				"command" : 4,
 				"file" : 16,
-				"line" : 23,
+				"line" : 270,
 				"parent" : 64
 			},
 			{
@@ -402,7 +402,7 @@
 			{
 				"command" : 5,
 				"file" : 17,
-				"line" : 2,
+				"line" : 11,
 				"parent" : 68
 			},
 			{
@@ -429,7 +429,7 @@
 			{
 				"command" : 4,
 				"file" : 18,
-				"line" : 270,
+				"line" : 23,
 				"parent" : 73
 			},
 			{
@@ -486,12 +486,12 @@
 			"id" : "opencv_imgcodecs::@e5f64ca75d8a3efadfa0"
 		},
 		{
-			"backtrace" : 44,
-			"id" : "opencv_videoio::@368e281a2b3422cd0411"
+			"backtrace" : 45,
+			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
 		},
 		{
 			"backtrace" : 49,
-			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 53,
@@ -503,19 +503,19 @@
 		},
 		{
 			"backtrace" : 63,
-			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
-		},
-		{
-			"backtrace" : 67,
-			"id" : "opencv_ts::@c974cb34bd96d8662201"
-		},
-		{
-			"backtrace" : 72,
 			"id" : "opencv_video::@08df6c0062966df3c8f9"
 		},
 		{
-			"backtrace" : 76,
+			"backtrace" : 67,
 			"id" : "opencv_gapi::@77f52973fba75ea81765"
+		},
+		{
+			"backtrace" : 72,
+			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
+		},
+		{
+			"backtrace" : 76,
+			"id" : "opencv_ts::@c974cb34bd96d8662201"
 		}
 	],
 	"id" : "opencv_modules::@6890427a1f51a3e7e1df",
@@ -555,12 +555,12 @@
 			"id" : "opencv_imgcodecs::@e5f64ca75d8a3efadfa0"
 		},
 		{
-			"backtrace" : 44,
-			"id" : "opencv_videoio::@368e281a2b3422cd0411"
+			"backtrace" : 45,
+			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
 		},
 		{
 			"backtrace" : 49,
-			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 53,
@@ -572,19 +572,19 @@
 		},
 		{
 			"backtrace" : 63,
-			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
-		},
-		{
-			"backtrace" : 67,
-			"id" : "opencv_ts::@c974cb34bd96d8662201"
-		},
-		{
-			"backtrace" : 72,
 			"id" : "opencv_video::@08df6c0062966df3c8f9"
 		},
 		{
-			"backtrace" : 76,
+			"backtrace" : 67,
 			"id" : "opencv_gapi::@77f52973fba75ea81765"
+		},
+		{
+			"backtrace" : 72,
+			"id" : "opencv_stitching::@c90dc6396798f553fb2f"
+		},
+		{
+			"backtrace" : 76,
+			"id" : "opencv_ts::@c974cb34bd96d8662201"
 		}
 	],
 	"paths" : 

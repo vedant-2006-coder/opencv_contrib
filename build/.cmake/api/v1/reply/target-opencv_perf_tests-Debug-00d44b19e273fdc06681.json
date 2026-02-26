@@ -24,9 +24,9 @@
 			"modules/videoio/CMakeLists.txt",
 			"modules/calib3d/CMakeLists.txt",
 			"modules/objdetect/CMakeLists.txt",
-			"modules/stitching/CMakeLists.txt",
 			"modules/video/CMakeLists.txt",
-			"modules/gapi/CMakeLists.txt"
+			"modules/gapi/CMakeLists.txt",
+			"modules/stitching/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -220,7 +220,7 @@
 			{
 				"command" : 4,
 				"file" : 12,
-				"line" : 11,
+				"line" : 2,
 				"parent" : 36
 			},
 			{
@@ -239,30 +239,30 @@
 				"file" : 13
 			},
 			{
-				"command" : 4,
-				"file" : 13,
-				"line" : 2,
-				"parent" : 40
-			},
-			{
 				"command" : 3,
-				"file" : 2,
-				"line" : 1124,
-				"parent" : 41
+				"file" : 13,
+				"line" : 412,
+				"parent" : 40
 			},
 			{
 				"command" : 2,
 				"file" : 2,
 				"line" : 1225,
-				"parent" : 42
+				"parent" : 41
 			},
 			{
 				"file" : 14
 			},
 			{
-				"command" : 3,
+				"command" : 4,
 				"file" : 14,
-				"line" : 412,
+				"line" : 11,
+				"parent" : 43
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 1124,
 				"parent" : 44
 			},
 			{
@@ -318,15 +318,15 @@
 		},
 		{
 			"backtrace" : 39,
-			"id" : "opencv_perf_stitching::@c90dc6396798f553fb2f"
-		},
-		{
-			"backtrace" : 43,
 			"id" : "opencv_perf_video::@08df6c0062966df3c8f9"
 		},
 		{
-			"backtrace" : 46,
+			"backtrace" : 42,
 			"id" : "opencv_perf_gapi::@77f52973fba75ea81765"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "opencv_perf_stitching::@c90dc6396798f553fb2f"
 		}
 	],
 	"id" : "opencv_perf_tests::@6890427a1f51a3e7e1df",
@@ -371,15 +371,15 @@
 		},
 		{
 			"backtrace" : 39,
-			"id" : "opencv_perf_stitching::@c90dc6396798f553fb2f"
-		},
-		{
-			"backtrace" : 43,
 			"id" : "opencv_perf_video::@08df6c0062966df3c8f9"
 		},
 		{
-			"backtrace" : 46,
+			"backtrace" : 42,
 			"id" : "opencv_perf_gapi::@77f52973fba75ea81765"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "opencv_perf_stitching::@c90dc6396798f553fb2f"
 		}
 	],
 	"paths" : 

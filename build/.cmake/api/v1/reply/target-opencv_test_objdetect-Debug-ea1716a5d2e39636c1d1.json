@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "bin/opencv_perf_objdetectd.exe"
+			"path" : "bin/opencv_test_objdetectd.exe"
 		},
 		{
-			"path" : "bin/opencv_perf_objdetectd.pdb"
+			"path" : "bin/opencv_test_objdetectd.pdb"
 		}
 	],
 	"backtrace" : 4,
@@ -15,7 +15,7 @@
 		[
 			"add_executable",
 			"ocv_add_executable",
-			"ocv_add_perf_tests",
+			"ocv_add_accuracy_tests",
 			"ocv_define_module",
 			"target_link_libraries",
 			"__ocv_push_target_link_libraries",
@@ -26,6 +26,8 @@
 			"add_definitions",
 			"ocv_add_module",
 			"include",
+			"set_target_properties",
+			"ocv_append_target_property",
 			"include_directories",
 			"ocv_include_directories",
 			"ocv_hal_register",
@@ -58,13 +60,13 @@
 			{
 				"command" : 2,
 				"file" : 1,
-				"line" : 1124,
+				"line" : 1123,
 				"parent" : 1
 			},
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 1222,
+				"line" : 1317,
 				"parent" : 2
 			},
 			{
@@ -76,7 +78,7 @@
 			{
 				"command" : 6,
 				"file" : 1,
-				"line" : 1224,
+				"line" : 1322,
 				"parent" : 2
 			},
 			{
@@ -127,13 +129,13 @@
 			{
 				"command" : 9,
 				"file" : 1,
-				"line" : 1231,
+				"line" : 1329,
 				"parent" : 2
 			},
 			{
 				"command" : 9,
 				"file" : 1,
-				"line" : 1228,
+				"line" : 1326,
 				"parent" : 2
 			},
 			{
@@ -192,22 +194,34 @@
 				"parent" : 24
 			},
 			{
-				"command" : 15,
+				"command" : 14,
+				"file" : 1,
+				"line" : 1347,
+				"parent" : 2
+			},
+			{
+				"command" : 13,
+				"file" : 0,
+				"line" : 328,
+				"parent" : 26
+			},
+			{
+				"command" : 17,
 				"file" : 5,
 				"line" : 1045,
 				"parent" : 18
 			},
 			{
-				"command" : 14,
+				"command" : 16,
 				"file" : 5,
 				"line" : 950,
-				"parent" : 26
+				"parent" : 28
 			},
 			{
-				"command" : 13,
+				"command" : 15,
 				"file" : 0,
 				"line" : 319,
-				"parent" : 27
+				"parent" : 29
 			},
 			{
 				"command" : 12,
@@ -217,31 +231,31 @@
 			},
 			{
 				"file" : 6,
-				"parent" : 29
-			},
-			{
-				"command" : 14,
-				"file" : 6,
-				"line" : 19,
-				"parent" : 30
-			},
-			{
-				"command" : 13,
-				"file" : 0,
-				"line" : 319,
 				"parent" : 31
 			},
 			{
-				"command" : 14,
+				"command" : 16,
 				"file" : 6,
-				"line" : 16,
-				"parent" : 30
+				"line" : 19,
+				"parent" : 32
 			},
 			{
-				"command" : 13,
+				"command" : 15,
 				"file" : 0,
 				"line" : 319,
 				"parent" : 33
+			},
+			{
+				"command" : 16,
+				"file" : 6,
+				"line" : 16,
+				"parent" : 32
+			},
+			{
+				"command" : 15,
+				"file" : 0,
+				"line" : 319,
+				"parent" : 35
 			},
 			{
 				"command" : 12,
@@ -251,169 +265,169 @@
 			},
 			{
 				"file" : 7,
-				"parent" : 35
-			},
-			{
-				"command" : 14,
-				"file" : 7,
-				"line" : 3,
-				"parent" : 36
-			},
-			{
-				"command" : 13,
-				"file" : 0,
-				"line" : 319,
 				"parent" : 37
 			},
 			{
-				"command" : 18,
+				"command" : 16,
+				"file" : 7,
+				"line" : 3,
+				"parent" : 38
+			},
+			{
+				"command" : 15,
+				"file" : 0,
+				"line" : 319,
+				"parent" : 39
+			},
+			{
+				"command" : 20,
 				"file" : 1,
-				"line" : 1223,
+				"line" : 1318,
 				"parent" : 2
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
-				"file" : 0,
-				"line" : 382,
-				"parent" : 40
-			},
-			{
-				"command" : 17,
-				"file" : 1,
-				"line" : 728,
-				"parent" : 39
-			},
-			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 42
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 44
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 46
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 48
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 50
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 52
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 54
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 56
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 58
 			},
 			{
-				"command" : 17,
+				"command" : 19,
 				"file" : 1,
 				"line" : 728,
-				"parent" : 39
+				"parent" : 41
 			},
 			{
-				"command" : 16,
+				"command" : 18,
 				"file" : 0,
 				"line" : 382,
 				"parent" : 60
 			},
 			{
-				"command" : 14,
+				"command" : 19,
+				"file" : 1,
+				"line" : 728,
+				"parent" : 41
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 382,
+				"parent" : 62
+			},
+			{
+				"command" : 16,
 				"file" : 5,
 				"line" : 627,
 				"parent" : 18
 			},
 			{
-				"command" : 13,
+				"command" : 15,
 				"file" : 0,
 				"line" : 315,
-				"parent" : 62
+				"parent" : 64
 			}
 		]
 	},
@@ -435,6 +449,10 @@
 		{
 			"backtrace" : 7,
 			"id" : "opencv_imgcodecs::@e5f64ca75d8a3efadfa0"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 7,
@@ -541,6 +559,10 @@
 					"define" : "__OPENCV_BUILD=1"
 				},
 				{
+					"backtrace" : 27,
+					"define" : "__OPENCV_TESTS=1"
+				},
+				{
 					"backtrace" : 17,
 					"define" : "__STDC_CONSTANT_MACROS"
 				},
@@ -556,67 +578,67 @@
 			"includes" : 
 			[
 				{
-					"backtrace" : 28,
+					"backtrace" : 30,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/hal/ipp/include"
 				},
 				{
-					"backtrace" : 32,
+					"backtrace" : 34,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/icv/include"
 				},
 				{
-					"backtrace" : 34,
+					"backtrace" : 36,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build/3rdparty/ippicv/ippicv_win/iw/include"
 				},
 				{
-					"backtrace" : 38,
+					"backtrace" : 40,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/3rdparty/dlpack/include"
 				},
 				{
-					"backtrace" : 41,
+					"backtrace" : 43,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/ts/include"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 45,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/objdetect/include"
 				},
 				{
-					"backtrace" : 45,
+					"backtrace" : 47,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/imgcodecs/include"
 				},
 				{
-					"backtrace" : 47,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/core/include"
-				},
-				{
 					"backtrace" : 49,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/flann/include"
-				},
-				{
-					"backtrace" : 51,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/imgproc/include"
-				},
-				{
-					"backtrace" : 53,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/dnn/include"
-				},
-				{
-					"backtrace" : 55,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/features2d/include"
-				},
-				{
-					"backtrace" : 57,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/calib3d/include"
-				},
-				{
-					"backtrace" : 59,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/videoio/include"
 				},
 				{
+					"backtrace" : 51,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/core/include"
+				},
+				{
+					"backtrace" : 53,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/flann/include"
+				},
+				{
+					"backtrace" : 55,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/imgproc/include"
+				},
+				{
+					"backtrace" : 57,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/dnn/include"
+				},
+				{
+					"backtrace" : 59,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/features2d/include"
+				},
+				{
 					"backtrace" : 61,
-					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/highgui/include"
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/calib3d/include"
 				},
 				{
 					"backtrace" : 63,
+					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/opencv/modules/highgui/include"
+				},
+				{
+					"backtrace" : 65,
 					"isSystem" : true,
 					"path" : "C:/Users/vedshiva/OneDrive/Documents/gsoc/build"
 				}
@@ -637,7 +659,13 @@
 				2,
 				3,
 				4,
-				5
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
 			]
 		}
 	],
@@ -685,11 +713,11 @@
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_videoio::@368e281a2b3422cd0411"
+			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
 		},
 		{
 			"backtrace" : 7,
-			"id" : "opencv_calib3d::@e8558e004ddb3d41eff9"
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
 		},
 		{
 			"backtrace" : 7,
@@ -704,7 +732,7 @@
 			"id" : "opencv_ts::@c974cb34bd96d8662201"
 		}
 	],
-	"id" : "opencv_perf_objdetect::@7f5df5b9e7e68549eda2",
+	"id" : "opencv_test_objdetect::@7f5df5b9e7e68549eda2",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -828,6 +856,10 @@
 		},
 		{
 			"backtrace" : 7,
+			"id" : "opencv_videoio::@368e281a2b3422cd0411"
+		},
+		{
+			"backtrace" : 7,
 			"id" : "opencv_core::@90e83aff1e86c0750a9d"
 		},
 		{
@@ -903,8 +935,8 @@
 			"id" : "ippicv::@6890427a1f51a3e7e1df"
 		}
 	],
-	"name" : "opencv_perf_objdetect",
-	"nameOnDisk" : "opencv_perf_objdetectd.exe",
+	"name" : "opencv_test_objdetect",
+	"nameOnDisk" : "opencv_test_objdetectd.exe",
 	"orderDependencies" : 
 	[
 		{
@@ -927,25 +959,33 @@
 			"name" : "Src\\opencl",
 			"sourceIndexes" : 
 			[
-				0,
-				1
+				0
 			]
 		},
 		{
 			"name" : "Src",
 			"sourceIndexes" : 
 			[
+				1,
 				2,
 				3,
 				4,
-				5
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
 			]
 		},
 		{
 			"name" : "Include",
 			"sourceIndexes" : 
 			[
-				6
+				12,
+				13,
+				14
 			]
 		}
 	],
@@ -954,42 +994,88 @@
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/opencl/perf_cascades.cpp",
+			"path" : "modules/objdetect/test/opencl/test_hogdetector.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/opencl/perf_hogdetect.cpp",
-			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 4,
-			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/perf_aruco.cpp",
+			"path" : "modules/objdetect/test/test_aruco_tutorial.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/perf_barcode.cpp",
+			"path" : "modules/objdetect/test/test_aruco_utils.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/perf_main.cpp",
+			"path" : "modules/objdetect/test/test_arucodetection.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
-			"path" : "modules/objdetect/perf/perf_qrcode_pipeline.cpp",
+			"path" : "modules/objdetect/test/test_barcode.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 4,
-			"path" : "modules/objdetect/perf/perf_precomp.hpp",
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_boarddetection.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_cascadeandhog.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_charucodetection.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_face.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_qrcode.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "modules/objdetect/test/test_qrcode_encode.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "modules/objdetect/test/test_aruco_utils.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "modules/objdetect/test/test_precomp.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "modules/objdetect/test/test_qr_utils.hpp",
 			"sourceGroupIndex" : 2
 		}
 	],

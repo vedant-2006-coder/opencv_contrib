@@ -31,13 +31,13 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "gen_opencv_objc_source_ios::@a30c39960e039b7550ce"
+			"id" : "gen_opencv_objc_source_osx::@a30c39960e039b7550ce"
 		},
 		{
 			"id" : "gen_opencv_objc_source_visionos::@a30c39960e039b7550ce"
 		},
 		{
-			"id" : "gen_opencv_objc_source_osx::@a30c39960e039b7550ce"
+			"id" : "gen_opencv_objc_source_ios::@a30c39960e039b7550ce"
 		}
 	],
 	"id" : "gen_opencv_objc_source::@a30c39960e039b7550ce",
@@ -45,13 +45,13 @@
 	"orderDependencies" : 
 	[
 		{
-			"id" : "gen_opencv_objc_source_ios::@a30c39960e039b7550ce"
+			"id" : "gen_opencv_objc_source_osx::@a30c39960e039b7550ce"
 		},
 		{
 			"id" : "gen_opencv_objc_source_visionos::@a30c39960e039b7550ce"
 		},
 		{
-			"id" : "gen_opencv_objc_source_osx::@a30c39960e039b7550ce"
+			"id" : "gen_opencv_objc_source_ios::@a30c39960e039b7550ce"
 		}
 	],
 	"paths" : 

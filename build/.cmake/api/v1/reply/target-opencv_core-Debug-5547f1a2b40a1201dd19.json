@@ -4004,10 +4004,6 @@
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 12,
-			"id" : "zlib::@a32f650fa87381c3cb1c"
-		},
-		{
 			"backtrace" : 9,
 			"id" : "ippiw::@5f1c6d7264a9a7781a27"
 		},
@@ -4018,6 +4014,10 @@
 		{
 			"backtrace" : 12,
 			"id" : "ittnotify::@abb975e843186cefb1e8"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "zlib::@a32f650fa87381c3cb1c"
 		}
 	],
 	"id" : "opencv_core::@90e83aff1e86c0750a9d",
